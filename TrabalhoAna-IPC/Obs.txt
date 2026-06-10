@@ -1,0 +1,1 @@
+Na exportação do PDF a fonte Times new Roman nao foi, porem no word ele está com a fonte correta.
